@@ -2,6 +2,9 @@
 
 Engineer, builder and wanderer. I build open-source tools for drone autonomy, flight physics, and aviation data. Every project ships with a full automated test suite, CI, and honest documentation of its own limitations.
 
+**Try every tool in your browser, no install:** [sajidkabir.com/tools](https://sajidkabir.com/tools)
+**Python packages on PyPI:** [pypi.org/user/sajidkabir](https://pypi.org/user/sajidkabir/) (pip install uav-link-budget, jarus-sora, and friends)
+
 My research focus is onboard autonomous decision-making for drones: aircraft that perceive their surroundings, evaluate options, and act on their own. Solar-electric endurance is a complementary line of work, growing out of my undergraduate thesis on a solar-powered quadcopter.
 
 ## Simulators
