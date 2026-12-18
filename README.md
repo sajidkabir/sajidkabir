@@ -19,6 +19,7 @@ My research focus is onboard autonomous decision-making for drones: aircraft tha
 
 | Project | What it does |
 | --- | --- |
+| [flight-log-analyzer](https://github.com/sajidkabir/flight-log-analyzer) | Drone flight log health reports from CSV logs (PX4, DJI, Betaflight, generic): battery sag, motor imbalance, vibration, plain-English verdicts |
 | [lidar-mission-planner](https://github.com/sajidkabir/lidar-mission-planner) | Drone LiDAR survey planning: flight lines, overlap, point density, USGS quality checks, mission pricing, GeoJSON and CSV export |
 | [uav-link-budget](https://github.com/sajidkabir/uav-link-budget) | UAV radio link budgets: Friis path loss, link margin, maximum range, Fresnel clearance, radio horizon, Shannon capacity |
 | [jarus-sora](https://github.com/sajidkabir/jarus-sora) | JARUS SORA 2.5 risk assessment: Concept of Operations in, Ground Risk Class, Air Risk Class, SAIL and safety objectives out |
